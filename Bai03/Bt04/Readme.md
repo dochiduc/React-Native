@@ -1,7 +1,7 @@
 # BÁO CÁO BÀI TẬP - QUẢN LÝ HỒ SƠ SINH VIÊN (ASYNCSTORAGE API)
 
 ## 1. Thông tin bài nộp
-* **Tên bài nộp:** AsyncStorageStudentApp (Bài 03 - AsyncStorage API)
+* **Tên bài nộp:** ProfileApp (Bài 03 - AsyncStorage API)
 * **Link ứng dụng từ Expo:** https://snack.expo.dev/@grondwalker/profileapp
 * **Thư viện / API sử dụng:** `@react-native-async-storage/async-storage` (`AsyncStorage.setItem`, `AsyncStorage.getItem`, `AsyncStorage.removeItem`), React Hooks (`useState`, `useEffect`), `SafeAreaView`, `ScrollView`, `TextInput`, `Pressable`, `Modal`, `ActivityIndicator`, `StyleSheet`
 * **Phong cách giao diện:** Tông màu đỏ – đen kết hợp các thẻ phản hồi trạng thái theo từng thao tác
