@@ -24,8 +24,6 @@
 
 ## 3. Hình ảnh sự thay đổi giao diện của các thành phần trong component và các component
 
-> **Hướng dẫn chèn ảnh:** Chạy ứng dụng trên Expo Snack, thực hiện lần lượt các thao tác nhập liệu, kiểm tra lỗi, lưu mới, mở lại ứng dụng, cập nhật và xóa hồ sơ, chụp ảnh sự thay đổi giao diện của các thành phần bên trong component và các component, sau đó chèn đường dẫn ảnh (ví dụ `./images/...`) vào cột **Ảnh minh họa**.
-
 | STT | Component / Thành phần bên trong component | Trạng thái & sự thay đổi giao diện cần chụp | Ảnh minh họa |
 | :-: | --- | --- | --- |
 | 1 | `FormCard` (`TextInput`, `inputError`, `errorText`) & `FeedbackCard` | Bấm **Lưu hồ sơ** khi còn ô trống hoặc sai định dạng email: viền ô nhập đổi đỏ, dòng lỗi xuất hiện dưới trường tương ứng và `FeedbackCard` chuyển sang tông đỏ cảnh báo. | <img width="408" height="793" alt="image" src="https://github.com/user-attachments/assets/70a594aa-e69f-48ee-8039-d8d18ee366df" /> |
