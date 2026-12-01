@@ -17,8 +17,6 @@
 
 ## 3. Hình ảnh sự thay đổi giao diện của các thành phần trong component và các component
 
-> **Hướng dẫn chèn ảnh:** Chạy **AlertApp** trên Expo Snack, chụp ảnh từng trạng thái thay đổi giao diện của các thành phần bên trong component và các component, sau đó chèn đường dẫn ảnh (ví dụ `./images/...`) vào cột **Ảnh minh họa**.
-
 | STT | Component / Thành phần bên trong component | Trạng thái & sự thay đổi giao diện cần chụp | Ảnh minh họa |
 | :-: | --- | --- | --- |
 | 1 | Màn hình chính (`Header`, `ButtonGroup`, `ResultCard`) | Trạng thái ban đầu với tông đỏ – đen, 3 nút (`Lưu thông tin`, `Xóa dữ liệu`, `Thoát`) và thẻ `KẾT QUẢ LỰA CHỌN` hiển thị trạng thái chờ thao tác. | <img width="392" height="590" alt="image" src="https://github.com/user-attachments/assets/c58a6078-dab0-4dc2-a425-5c9185a8ca75" /> |
