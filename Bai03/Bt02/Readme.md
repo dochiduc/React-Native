@@ -24,8 +24,6 @@
 
 ## 3. Hình ảnh sự thay đổi giao diện của các thành phần trong component và các component
 
-> **Hướng dẫn chèn ảnh:** Chạy ứng dụng trên Expo Snack, chụp ảnh từng trạng thái thay đổi giao diện của các thành phần bên trong component và các component, sau đó chèn đường dẫn ảnh (ví dụ `./images/...`) vào cột **Ảnh minh họa**.
-
 | STT | Component / Thành phần bên trong component | Trạng thái & sự thay đổi giao diện cần chụp | Ảnh minh họa |
 | :-: | --- | --- | --- |
 | 1 | `TextInput` & Bộ đếm ký tự (`charCount`) | Nhập văn bản vào ô `NỘI DUNG VĂN BẢN` và chụp sự thay đổi của `Số ký tự` / badge ký tự tăng theo thời gian thực cùng nội dung hiển thị trong ô. | <img width="407" height="613" alt="image" src="https://github.com/user-attachments/assets/858f05c2-ad64-4cb9-9701-662dc30a9e3b" /> |
