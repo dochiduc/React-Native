@@ -24,8 +24,6 @@
 
 ## 3. Hình ảnh sự thay đổi giao diện của các thành phần trong component và các component
 
-> **Hướng dẫn chèn ảnh:** Chạy ứng dụng trên Expo Snack, thay đổi kích thước vùng hiển thị / xoay màn hình hoặc tương tác trên thẻ phim, chụp ảnh từng trạng thái thay đổi giao diện của các thành phần trong component và các component, sau đó chèn đường dẫn ảnh (ví dụ `./images/...`) vào cột **Ảnh minh họa**.
-
 | STT | Component / Thành phần bên trong component | Trạng thái & sự thay đổi giao diện cần chụp | Ảnh minh họa |
 | :-: | --- | --- | --- |
 | 1 | `HeaderCard` (`infoGrid`, `goldTag`) & Grid (1 cột) | Vùng hiển thị hẹp (`width < 520px`, chế độ `Dọc / Portrait`): hiển thị kích thước rộng/cao, nhãn `1 CỘT` và 6 thẻ `MovieCard` xếp thành 1 cột. | <img width="323" height="795" alt="image" src="https://github.com/user-attachments/assets/39a3970a-ba0c-434f-a350-ea80ca794365" /> |
