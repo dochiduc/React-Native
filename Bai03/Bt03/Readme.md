@@ -2,7 +2,7 @@
 
 ## 1. Thông tin bài nộp
 * **Tên bài nộp:** DimensionsMovieApp (Bài 03 - Dimensions API & Responsive Movie Grid)
-* **Link ứng dụng từ Expo:** [Dán link ứng dụng Expo Snack của bạn tại đây, ví dụ https://snack.expo.dev/@grondwalker/screenapp]
+* **Link ứng dụng từ Expo:** https://snack.expo.dev/@grondwalker/screenapp
 * **API & kỹ thuật sử dụng:** React Native `useWindowDimensions()`, `SafeAreaView`, `ScrollView`, `View`, `Text`, `Image`, `Pressable`, `StyleSheet`, `StatusBar`
 * **Chủ đề & phong cách giao diện:** Danh sách 6 tác phẩm điện ảnh, tông màu **đỏ chủ đạo** kết hợp điểm nhấn **vàng gold (`#fbbf24`)** và **đen (`#09090b`, `#141417`)**
 
