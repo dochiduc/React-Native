@@ -6,9 +6,7 @@
 
 * **Tên bài nộp:** `SettingsApp`
 * **Chủ đề:** Bài 4 — Cơ sở dữ liệu và lưu trữ trên thiết bị di động
-* **Thư viện lưu trữ chính:** `@react-native-async-storage/async-storage` (khóa lưu trữ: `@walker_settings_app_v1`)
-* **Link ứng dụng trên Expo Snack:** `https://snack.expo.dev/@grondwalker/settingsapp?platform=android` *(cập nhật link Snack thực tế của bạn nếu đổi tên/slug trên Expo)*
-* **Link dự án / trang quản trị Expo:** `https://expo.dev/accounts/grondwalker/projects`
+* **Link ứng dụng trên Expo Snack:** https://snack.expo.dev/@grondwalker/settingsapp
 
 ## 2. Cấu Trúc Thư Mục & Chức Năng Các File Code
 
